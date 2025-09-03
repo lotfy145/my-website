@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مساحة خاصة</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f6f7fb; margin:0; padding:20px; }
+    h1 { text-align:center; }
+    .card { background:#fff; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,.1);
+            padding:20px; margin:20px auto; max-width:700px; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; }
+    .gallery img { width:100%; border-radius:8px; }
+  </style>
+</head>
+<body>
+  <h1>🌟 مساحة خاصة 🌟</h1>
+
+  <div class="card">
+    <h2>رسالة</h2>
+    <p id="message">✍️ اكتب رسالتك هنا</p>
+  </div>
+
+  <div class="card">
+    <h2>صور</h2>
+    <div class="gallery">
+      <img src="images/photo1.jpg" alt="صورة 1">
+      <img src="images/photo2.jpg" alt="صورة 2">
+      <img src="images/photo3.jpg" alt="صورة 3">
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>موسيقى / فيديو</h2>
+    <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID"
+      frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+  </div>
+</body>
+</html>
